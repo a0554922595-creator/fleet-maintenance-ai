@@ -54,7 +54,7 @@ st.markdown(
     <div style='text-align: center; padding: 15px; background-color: #1E293B; border-radius: 10px; color: #F8FAFC;'>
         <h4 style='margin: 0; color: #38BDF8;'>تطوير وإشراف: م. علي أحمد الزبيدي</h4>
         <p style='margin: 5px 0; font-size: 14px;'>هندسة المشاريع وأنظمة تحليل بيانات الصيانة الوقائية للمعدات الثقيلة</p>
-        <p style='margin: 0; font-size: 15px; font-weight: bold;'>للطلب وتخصيص نسخة لأسطولكم (واتساب / اتصال): 0554922595</p>
+        <p style='margin: 0; font-size: 15px; font-weight: bold;'>للطلب وتخصيص نسخة لأسطولكم (واتساب / اتصال): 0506435249</p>
     </div>
     """,
     unsafe_allow_html=True
